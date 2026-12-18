@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "material_id_pass"
+name = "Material ID Pass"
+version = "1.0.0"
+tagline = "KeyShot-style clown pass: flat ID colors saved with every render"
+maintainer = "Sanket Dhone"
+type = "add-on"
+
+tags = ["Render", "Compositing"]
+
+# Uses the Blender 5 compositor API (scene.compositing_node_group, File Output items).
+blender_version_min = "5.0.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Save ID-pass images and the color legend CSV"
